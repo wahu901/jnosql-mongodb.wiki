@@ -6,7 +6,9 @@ Welcome to the jnosql-mongodb wiki!
 
 3.  docker exec -it mongodb bash
 
-In mongo db shell : 
+4. Execute "mongo"
+
+In mongodb shell : 
 
 a.  show dbs
 
